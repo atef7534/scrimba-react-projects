@@ -1,0 +1,139 @@
+:root {
+  --bg-color: #23252c;
+  --bg-card-color: #1a1b21;
+  --footer-color: #161619;
+}
+
+body {
+  background-color: var(--bg-color);
+  font-family: arial;
+}
+
+/* Profile */
+.img-container {
+  width: 400px;
+  height: 200px;
+  overflow: hidden;
+}
+
+.prof {
+  width: 100%;
+  margin-top: -70px;
+}
+
+/* Data */
+.data {
+  padding: 10px;
+  text-align: center;
+  color: #fff;
+  background-color: var(--bg-card-color);
+}
+
+.name {
+  font-size: 2.2rem;
+  padding-top: 10px;
+  line-height: 1.1;
+}
+
+.job {
+  color: #f3bf99;
+  font-size: 1rem;
+  font-weight: normal;
+  letter-spacing: 0.3px;
+  line-height: 1.5;
+  margin-bottom: 5px;
+}
+
+.website {
+  font-weight: normal;
+  font-size: 0.8rem;
+}
+
+/* Contact */
+.contact {
+  background-color: var(--bg-card-color);
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn {
+  width: 140px;
+  cursor: pointer;
+  position: relative;
+  padding: 10px 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.btn-email {
+  color: var(--bg-color);
+}
+
+.btn-linkedin {
+  color: #fff;
+  background-color: #5093e2;
+}
+
+.btn-icon {
+  width: 20px;
+  margin-right: 10px;
+}
+
+/* About & Interests */
+.about,
+.interests {
+  background-color: var(--bg-card-color);
+  width: 100%;
+  padding: 20px;
+  color: #fff;
+  padding-bottom: 10px;
+}
+
+.interests {
+  padding-top: 10px;
+}
+
+.title {
+  margin-left: 8px;
+}
+
+.content {
+  width: 84%;
+  padding: 9px;
+  color: #dcdcdc;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* Footer */
+.footer {
+  background-color: var(--footer-color);
+  padding: 15px 20px;
+}
+
+.social {
+  display: flex;
+  list-style-type: none;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 5px;
+}
+
+.social li {
+  background-color: #918e9b;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.social-icon {
+  width: 20px;
+  margin-bottom: -4px;
+}
